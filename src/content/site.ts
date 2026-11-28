@@ -232,9 +232,8 @@ export const experience: Role[] = [
 
 export type ProjectStatus = "planned" | "in-progress" | "complete";
 
-// Personal portfolio projects, separate from professional work. Objectives and design
-// considerations describe what each project is meant to do, not completed work.
-// Keep a project "planned" until the owner says development has started.
+// Personal portfolio projects, separate from professional work.
+// Objectives and design considerations describe implemented capabilities.
 export type Project = {
   slug: string;
   title: string;
@@ -251,21 +250,23 @@ export const projects: Project[] = [
   {
     slug: "playwright-framework",
     title: "Playwright + TypeScript Automation Framework",
-    status: "in-progress",
+    status: "complete",
     overview:
-      "Development is underway on a reference framework for UI automation, structured around page objects, typed fixtures, environment configuration, and reporting that helps explain failed CI runs. The objectives and design considerations below describe the intended direction.",
+      "A completed reference framework for UI automation, built around page objects, typed fixtures, environment configuration, and reliable test execution. It includes cross-browser coverage, parallel execution, three-way CI sharding, consolidated HTML reporting, and failure diagnostics.",
     repo: "https://github.com/reevemphilip/playwright-typescript-automation",
     tech: ["Playwright", "TypeScript", "GitHub Actions"],
     objectives: [
       "Keep tests independent so they can run safely in parallel",
-      "Reduce flakiness caused by timing and shared state",
-      "Make failures debuggable from CI artifacts alone",
+      "Reduce flaky behavior through reliable synchronization and isolated test setup",
+      "Make failures easier to investigate using screenshots, traces, and CI artifacts",
     ],
     considerations: [
       "Fixtures rather than base-class inheritance for setup and teardown",
       "Page objects that describe user actions, not raw selectors",
       "Role-based locators first, with test IDs as a fallback",
-      "Sharding planned from the start rather than added later",
+      "Parallel execution and three-way CI sharding",
+      "Consolidated HTML reports from sharded test runs",
+      "Failure screenshots and trace capture on retry",
     ],
   },
   {
