@@ -275,6 +275,7 @@ export const projects: Project[] = [
     status: "in-progress",
     overview:
       "An API testing framework built with TypeScript and Playwright, focused on validating API behavior and response data—not just status codes.",
+    repo: "https://github.com/reevemphilip/api-testing-framework",
     tech: ["TypeScript", "Playwright API testing", "Schema validation"],
     objectives: [
       "Reliable test data setup and cleanup",
