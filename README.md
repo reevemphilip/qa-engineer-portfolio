@@ -1,24 +1,58 @@
-# QA Engineer Portfolio
+# Reeve Philip — QA Engineering Portfolio
 
-are you able to build a website for a staff qa engineer
+[![Portfolio CI](https://github.com/reevemphilip/qa-engineer-portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/reevemphilip/qa-engineer-portfolio/actions/workflows/ci.yml)
 
-This project was built with [Lovable](https://lovable.dev).
+Personal portfolio showcasing my work in quality engineering, test automation, API and backend testing, performance testing, and AI/LLM testing.
 
-## Build with Lovable
+**Live site:** [qa-engineer-portfolio.reevemphilip.workers.dev](https://qa-engineer-portfolio.reevemphilip.workers.dev/)
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/1069202f-803c-5639-a60e-db43fb1eb06a).
+## About
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+I’m a Staff QA Engineer focused on building automation frameworks and helping teams catch issues earlier and release with confidence. My experience spans UI, API, backend, integration, and performance testing, along with CI/CD test automation and quality strategy.
 
-## Development
+This portfolio brings together my professional background, technical skills, and hands-on projects.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Featured Projects
+
+- **[Playwright + TypeScript Automation Framework](https://github.com/reevemphilip/playwright-typescript-automation)** — UI automation framework using page objects, fixtures, parallel execution, and GitHub Actions.
+- **[API Testing Framework](https://github.com/reevemphilip/api-testing-framework)** — TypeScript and Playwright API tests focused on response behavior and data validation.
+
+## Portfolio Sections
+
+- **About and Experience** — Professional background and quality engineering experience.
+- **Skills** — Automation, API and backend testing, CI/CD, performance, and AI/LLM testing.
+- **Projects** — Hands-on frameworks and testing initiatives.
+- **AI** — Experience with AI-powered feature testing and AI-assisted test automation.
+
+## Built With
+
+- React and TypeScript
+- TanStack Start
+- Vite
+- Tailwind CSS
+- Vitest
+- ESLint and Prettier
+- GitHub Actions
+
+## Run Locally
+
+Requires Node.js and npm.
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+git clone https://github.com/reevemphilip/qa-engineer-portfolio.git
+cd qa-engineer-portfolio
+npm ci
 npm run dev
 ```
+
+## Quality Checks
+
+Run the same checks used by the GitHub Actions workflow:
+
+```sh
+npm run lint
+npm test
+npm run build
+```
+
+The test suite covers portfolio links, contact behavior, and application routing.
