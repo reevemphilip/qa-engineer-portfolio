@@ -272,9 +272,9 @@ export const projects: Project[] = [
   {
     slug: "api-framework",
     title: "API Testing Framework",
-    status: "planned",
+    status: "in-progress",
     overview:
-      "A planned API testing layer focused on validating behavior and data, not just status codes.",
+      "An API testing framework built with TypeScript and Playwright, focused on validating API behavior and response data—not just status codes.",
     tech: ["TypeScript", "Playwright API testing", "Schema validation"],
     objectives: [
       "Reliable test data setup and cleanup",
