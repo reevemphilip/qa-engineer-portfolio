@@ -244,6 +244,7 @@ export type Project = {
   considerations: string[];
   /** Public repository URL; only set for repositories the owner has shared. */
   repo?: string;
+  repos?: { label: string; url: string }[];
 };
 
 export const projects: Project[] = [
@@ -286,6 +287,33 @@ export const projects: Project[] = [
       "Typed clients per service so tests read clearly",
       "Schema validation on every response",
       "Data builders instead of shared fixture files",
+    ],
+  },
+  {
+    slug: "ai-stock-predictor",
+    title: "AI-Powered Stock Analysis Demo",
+    status: "in-progress",
+    overview:
+      "A JavaScript stock analysis demo with an Express backend that retrieves stock data and generates AI-assisted reports using Gemini. This is a learning project, not financial advice.",
+    tech: ["JavaScript", "Node.js", "Express", "Gemini API", "Polygon API"],
+    repos: [
+      {
+        label: "Frontend repository",
+        url: "https://github.com/reevemphilip/ai-stock-predictor",
+      },
+      {
+        label: "Backend repository",
+        url: "https://github.com/reevemphilip/gemini-api-practice",
+      },
+    ],
+    objectives: [
+      "Retrieve stock data through a backend API",
+      "Generate AI-assisted reports from selected stock tickers",
+      "Practice integration between a frontend and backend service",
+    ],
+    considerations: [
+      "Keep API credentials on the backend",
+      "Treat generated reports as demonstrations, not financial advice",
     ],
   },
   {
