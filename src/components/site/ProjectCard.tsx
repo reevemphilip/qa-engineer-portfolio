@@ -51,7 +51,7 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
           </ul>
         </div>
       </div>
-       {project.repos?.length ? (
+      {project.repos?.length ? (
         <div className="mt-6 border-t border-border/60 pt-5">
           <div className="flex flex-wrap gap-x-6 gap-y-3">
             {project.repos.map((repo) => (
@@ -67,7 +67,7 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
             ))}
           </div>
         </div>
-    ) : project.repo ? (
+      ) : project.repo ? (
         <div className="mt-6 border-t border-border/60 pt-5">
           <a
             href={project.repo}
